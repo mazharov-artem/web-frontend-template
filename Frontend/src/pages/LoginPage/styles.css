@@ -1,28 +1,37 @@
 .login-page {
   width: 100vw;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 
+.login-page .card {
+  width: 320px;
+}
+
 .login-page label {
-  font-size: 16px;
+  font-size: 14px;
   margin-top: 3px;
   margin-bottom: 3px;
+}
+
+.login-page input {
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .login-page .caption {
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: 28px;
+  font-size: 24px;
   font-weight: bold;
-  margin: 10px 80px;
+  margin: 10px 40px;
 }
 
 .login-page .error-message {
-  color: red;
+  color: var(--danger);
   margin: 5px;
 }

@@ -1,3 +1,17 @@
+:root {
+  --bg: #12161d;
+  --bg-panel: #1b212b;
+  --bg-input: #232b37;
+  --border: #2e3846;
+  --text: #e6ebf2;
+  --text-muted: #8d99a8;
+  --accent: #4d9fff;
+  --accent-soft: rgba(77, 159, 255, 0.16);
+  --success: #35b26a;
+  --danger: #e05252;
+  --warning: #d99a2b;
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -7,4 +21,39 @@ body {
     "Segoe UI",
     Roboto,
     sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 10px;
+  color: var(--text);
+  transition: border-color 150ms ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+table,
+th,
+td {
+  color: var(--text);
 }

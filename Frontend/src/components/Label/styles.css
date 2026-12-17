@@ -2,9 +2,12 @@
   display: flex;
   justify-content: space-between;
   align-items: baseline;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
 }
 
 .label-error {
-  font-size: 0.75em;
-  color: red;
+  font-size: 0.8em;
+  color: var(--danger);
 }

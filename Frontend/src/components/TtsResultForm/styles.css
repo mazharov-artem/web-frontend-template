@@ -1,0 +1,27 @@
+.tts-result-form-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.tts-result-form-container input,
+.tts-result-form-container select,
+.tts-result-form-container textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tts-result-form-container textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.file-field {
+  margin-top: 4px;
+}
+
+.file-name {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--accent);
+  word-break: break-all;
+}

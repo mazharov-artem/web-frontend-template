@@ -1,10 +1,19 @@
 .main-container .main-table {
-  width: 70%;
+  width: 68%;
   height: 100%;
+}
+
+.main-container .main-table .card {
+  flex: 1;
 }
 
 .item-table th.sortable {
   cursor: pointer;
+  user-select: none;
+}
+
+.item-table th.sortable:hover {
+  color: var(--text);
 }
 
 .table-footer {
@@ -17,19 +26,43 @@
 
 .table-footer select {
   padding: 5px 8px;
-  border: 1px solid #0002;
-  border-radius: 10px;
 }
 
 .table-filters {
-  padding-top: 25px;
+  padding-top: 20px;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
 }
 
 .table-filters .table-inputs {
   display: flex;
   gap: 10px;
+  flex: 1;
+}
+
+.table-filters input,
+.table-filters select {
+  width: 100%;
+}
+
+.table-filters .name-search {
+  flex: 1;
+}
+
+.table-filters .status-select {
+  flex: 1;
+}
+
+@media (max-width: 900px) {
+  .main-container .main-table {
+    width: 100%;
+  }
+
+  .table-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }

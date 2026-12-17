@@ -5,7 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import Card from "../../components/Card/Card.jsx";
 import PageLayout from "../../components/PageLayout/PageLayout.jsx";
 import SelectTable from "../../components/SelectTable/SelectTable.jsx";
-import { dictionaries } from "../../utils/api/dictionaries.js";
+import { dictionaries } from "../../utils/api/ttsResults.js";
 import DictionaryValues from "./DictionaryValues.jsx";
 import EditDictionaryValue from "./EditDictionaryValue.jsx";
 
@@ -41,7 +41,7 @@ const AdministrationPage = () => {
       <div className="dict-section">
         <Card>
           <div className="table-title">
-            <h3>Словари</h3>
+            <h3>Справочники</h3>
           </div>
           <SelectTable
             title="Название"
